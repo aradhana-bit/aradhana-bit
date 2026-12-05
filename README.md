@@ -4,11 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=21&duration=3000&pause=1000&color=D9A0AE&center=true&vCenter=true&width=650&lines=B.Tech+Computer+Science+Student;Aspiring+Data+Scientist;Developer+%7C+Problem+Solver;Learning%2C+Building%2C+Growing."/>
 
-<br/>
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-2B0F1A?style=for-the-badge&logo=leetcode&logoColor=F2E5E8)](https://leetcode.com/u/o3Co4vMh0R/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-401525?style=for-the-badge&logo=linkedin&logoColor=F2E5E8)](https://www.linkedin.com/in/s-aradhana-a9ab51306/)
-
 </div>
 
 ---
