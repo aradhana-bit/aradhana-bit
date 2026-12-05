@@ -1,67 +1,65 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:2B0F1A,40:6B263E,75:401525,100:2B0F1A&text=ARADHANA&fontColor=F2E5E8&fontSize=65&fontAlignY=38&desc=Building%20ideas%20into%20reality&descAlignY=58&descSize=17&animation=fadeIn"/>
+<img width="100%" src="https://raw.githubusercontent.com/aradhana-bit/aradhana-bit/main/assets/burgundy-banner.svg" alt="Aradhana — Burgundy cherry blossom banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=21&duration=3000&pause=1000&color=D9A0AE&center=true&vCenter=true&width=650&lines=B.Tech+Computer+Science+Student;Aspiring+Data+Scientist;Developer+%7C+Problem+Solver;Learning%2C+Building%2C+Growing."/>
+<br/>
+
+<a href="https://www.linkedin.com/in/aradhana-dev/"><img src="https://img.shields.io/badge/LinkedIn-98334A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://leetcode.com/u/o3Co4vMh0R/"><img src="https://img.shields.io/badge/LeetCode-98334A?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
+<a href="https://github.com/aradhana-bit"><img src="https://img.shields.io/badge/GitHub-98334A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
 </div>
 
 ---
 
-## ✦ About Me
+## About
 
-I am a **B.Tech Computer Science and Engineering student** interested in data science, software development, artificial intelligence, and problem-solving.
+I'm **S. Aradhana**, a B.Tech Computer Science and Engineering student at **K.R. Mangalam University**.
 
-I enjoy exploring new technologies, building practical applications, and turning ideas into working projects. My current learning journey includes:
+I enjoy building practical software, exploring how systems work, and strengthening my problem-solving skills. I'm currently developing my foundations in software engineering while working toward my long-term goal of becoming a **Data Scientist**.
 
-- Data Structures and Algorithms
-- Database Management Systems
-- Web Development
-- Computer Architecture
-- Python and problem-solving
-
-**Current goal:** Grow into a skilled Data Scientist while building strong software engineering fundamentals.
+- 🎓 B.Tech CSE · 3rd Semester
+- 💻 Interested in Python, data science, AI, and full-stack development
+- 🌱 Currently learning DSA, databases, web development, and computer architecture
+- 🎯 Focused on consistent learning and building useful projects
 
 ---
 
-## ✦ Tech Stack
+## Tech Stack
 
 <div align="center">
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark" />
-
-**Frameworks & Development**
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,tailwind&theme=dark" />
-
-**Databases & Tools**
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,cpp,java,js,html,css,react,nodejs,express,tailwind,mysql,mongodb,git,github,vscode&theme=dark" alt="Technology stack"/>
 
 </div>
 
 ---
 
-## ✦ Featured Projects
+## Featured Projects
 
-| Project | Description |
+| Project | What it is |
 | --- | --- |
-| [Lucy AI](https://github.com/aradhana-bit/lucy) | An AI workforce and assistant platform under development. |
-| [CareerCoach](https://github.com/aradhana-bit/CareerCoach) | A career development workspace designed for college students. |
-| [NOURIQ](https://github.com/aradhana-bit/NOURIQ) | A university cafeteria operations and food waste management system. |
-| [Hack Computer Architecture](https://github.com/aradhana-bit/hack-computer-architecture) | Hack computer implementation using HDL, Hack assembly, and Python. |
-| [Secure-Connect](https://github.com/aradhana-bit/Secure-Connect) | A secure communication backend with JWT authentication and real-time messaging. |
-| [CineTrack](https://github.com/aradhana-bit/cinetrack) | A movie discovery and personal watchlist application built with React. |
+| [Lucy](https://github.com/aradhana-bit/lucy) | AI companion and assistant project. |
+| [CareerCoach](https://github.com/aradhana-bit/CareerCoach) | Career guidance platform for students. |
+| [NOURIQ](https://github.com/aradhana-bit/NOURIQ) | University cafeteria food-demand and waste-management system. |
+| [Hack Computer Architecture](https://github.com/aradhana-bit/hack-computer-architecture) | Hack computer architecture and Nand2Tetris learning project. |
+| [Secure-Connect](https://github.com/aradhana-bit/Secure-Connect) | Secure communication and real-time messaging project. |
+| [CineTrack](https://github.com/aradhana-bit/cinetrack) | Movie discovery and watchlist application. |
+| [Smart Utility Toolkit](https://github.com/aradhana-bit/smart_utility_toolkit) | Collection of useful everyday utilities. |
+| [Student Scoreboard](https://github.com/aradhana-bit/react-student-scoreboard) | React-based student scoreboard application. |
 
 ---
 
-## ✦ GitHub Activity
+## GitHub Statistics
 
 <div align="center">
 
-<img width="70%" src="https://streak-stats.demolab.com?user=aradhana-bit&hide_border=true&background=2B0F1A&ring=B45C75&fire=D9A0AE&currStreakLabel=F2E5E8&sideLabels=D9A0AE&currStreakNum=F2E5E8&sideNums=F2E5E8&dates=B45C75" alt="GitHub contribution streak"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=aradhana-bit&show_icons=true&hide_border=true&bg_color=16070D&title_color=E9A7B7&text_color=F4E6EA&icon_color=98334A&ring_color=98334A" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aradhana-bit&layout=compact&hide_border=true&bg_color=16070D&title_color=E9A7B7&text_color=F4E6EA" alt="Most used languages"/>
+
+<br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=aradhana-bit&bg_color=16070D&color=E9A7B7&line=98334A&point=F4E6EA&area=true&area_color=6B263E&hide_border=true" alt="GitHub contribution activity"/>
 
 </div>
 
@@ -69,8 +67,8 @@ I enjoy exploring new technologies, building practical applications, and turning
 
 <div align="center">
 
-### ✧ A little progress every day adds up.
+### A little progress every day adds up.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B0F1A,50:6B263E,100:2B0F1A&height=110&section=footer"/>
+<sub>Designed with a burgundy palette · #98334A</sub>
 
 </div>
