@@ -68,10 +68,6 @@ I enjoy exploring new technologies, building practical applications, and turning
 
 <img width="70%" src="https://streak-stats.demolab.com?user=aradhana-bit&hide_border=true&background=2B0F1A&ring=B45C75&fire=D9A0AE&currStreakLabel=F2E5E8&sideLabels=D9A0AE&currStreakNum=F2E5E8&sideNums=F2E5E8&dates=B45C75" alt="GitHub contribution streak"/>
 
-<br/>
-
-[**View my full contribution activity on GitHub →**](https://github.com/aradhana-bit)
-
 </div>
 
 ---
