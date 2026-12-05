@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:2B0F1A,40:6B263E,75:401525,100:2B0F1A&text=ARADHANA&fontColor=F2E5E8&fontSize=65&fontAlignY=38&desc=Building%20ideas%20into%20reality&descAlignY=58&descSize=17&animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=21&duration=3000&pause=1000&color=D9A0AE&center=true&vCenter=true&width=650&lines=B.Tech+Computer+Science+Student;Aspiring+Data+Scientist;Developer+%7C+Problem+Solver;Learning%2C+Building%2C+Growing." />
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=21&duration=3000&pause=1000&color=D9A0AE&center=true&vCenter=true&width=650&lines=B.Tech+Computer+Science+Student;Aspiring+Data+Scientist;Developer+%7C+Problem+Solver;Learning%2C+Building%2C+Growing."/>
 
 <br/>
 
@@ -62,25 +62,15 @@ I enjoy exploring new technologies, building practical applications, and turning
 
 ---
 
-## ✦ GitHub Statistics
+## ✦ GitHub Activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aradhana-bit&show_icons=true&hide_border=true&bg_color=2B0F1A&title_color=D9A0AE&text_color=F2E5E8&icon_color=B45C75&ring_color=B45C75" />
+<img width="70%" src="https://streak-stats.demolab.com?user=aradhana-bit&hide_border=true&background=2B0F1A&ring=B45C75&fire=D9A0AE&currStreakLabel=F2E5E8&sideLabels=D9A0AE&currStreakNum=F2E5E8&sideNums=F2E5E8&dates=B45C75" alt="GitHub contribution streak"/>
 
-<img width="49%" src="https://streak-stats.demolab.com?user=aradhana-bit&hide_border=true&background=2B0F1A&ring=B45C75&fire=D9A0AE&currStreakLabel=F2E5E8&sideLabels=D9A0AE&currStreakNum=F2E5E8&sideNums=F2E5E8&dates=B45C75" />
+<br/>
 
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aradhana-bit&layout=compact&hide_border=true&bg_color=2B0F1A&title_color=D9A0AE&text_color=F2E5E8" />
-
-</div>
-
----
-
-## ✦ Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aradhana-bit&bg_color=2B0F1A&color=D9A0AE&line=B45C75&point=F2E5E8&area=true&hide_border=true" width="100%"/>
+[**View my full contribution activity on GitHub →**](https://github.com/aradhana-bit)
 
 </div>
 
