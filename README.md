@@ -6,7 +6,7 @@
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-2B0F1A?style=for-the-badge&logo=github&logoColor=F2E5E8)](https://github.com/aradhana-bit)
+[![LeetCode](https://img.shields.io/badge/LeetCode-2B0F1A?style=for-the-badge&logo=leetcode&logoColor=F2E5E8)](https://leetcode.com/u/o3Co4vMh0R/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-401525?style=for-the-badge&logo=linkedin&logoColor=F2E5E8)](https://www.linkedin.com/in/s-aradhana-a9ab51306/)
 
 </div>
