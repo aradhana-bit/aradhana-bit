@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title desc">
+<title id="title">Aradhana — Burgundy profile banner</title>
+<desc id="desc">A burgundy night sky with a glowing moon, cherry blossom petals and a mountain silhouette.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16070D"/><stop offset=".48" stop-color="#4B1728"/><stop offset="1" stop-color="#17080F"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#F6A7B8" stop-opacity=".9"/><stop offset="1" stop-color="#98334A" stop-opacity="0"/></radialGradient>
+  <linearGradient id="mount" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#35101E"/><stop offset="1" stop-color="#10070C"/></linearGradient>
+</defs>
+<rect width="1280" height="340" fill="url(#bg)"/>
+<circle cx="890" cy="135" r="175" fill="url(#glow)"/>
+<circle cx="890" cy="135" r="69" fill="#F4B2C0" opacity=".95"/>
+<path d="M0 255 150 160 235 230 360 125 470 245 610 170 760 252 910 155 1040 245 1160 150 1280 230V340H0Z" fill="url(#mount)"/>
+<path d="M0 278 175 220 290 278 460 205 610 285 790 220 950 285 1110 215 1280 270V340H0Z" fill="#10070C" opacity=".88"/>
+<g fill="#D95C7A" opacity=".8">
+<circle cx="82" cy="65" r="4"/><circle cx="140" cy="115" r="3"/><circle cx="205" cy="48" r="5"/><circle cx="280" cy="90" r="3"/><circle cx="365" cy="38" r="4"/><circle cx="505" cy="83" r="3"/><circle cx="1080" cy="48" r="4"/><circle cx="1160" cy="95" r="3"/><circle cx="1210" cy="40" r="5"/>
+</g>
+<g fill="#E77D98" opacity=".75">
+<path d="M72 30q18 8 8 24q-16 6-20-10q0-9 12-14Z"/><path d="M185 95q18 8 8 24q-16 6-20-10q0-9 12-14Z"/><path d="M315 35q18 8 8 24q-16 6-20-10q0-9 12-14Z"/><path d="M1110 145q18 8 8 24q-16 6-20-10q0-9 12-14Z"/><path d="M1215 85q18 8 8 24q-16 6-20-10q0-9 12-14Z"/>
+</g>
+<path d="M0 0H1280V8H0Z" fill="#98334A"/>
+<text x="76" y="165" fill="#F8E8ED" font-family="Georgia,serif" font-size="62" letter-spacing="8">ARADHANA</text>
+<text x="82" y="207" fill="#E9A7B7" font-family="Arial,sans-serif" font-size="19" letter-spacing="3">BUILDING IDEAS INTO REALITY</text>
+<path d="M82 229h250" stroke="#98334A" stroke-width="3" stroke-linecap="round"/>
+<text x="84" y="273" fill="#D9B8C1" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">COMPUTER SCIENCE  ·  DEVELOPMENT  ·  DATA SCIENCE</text>
+</svg>
